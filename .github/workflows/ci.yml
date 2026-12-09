@@ -1,0 +1,58 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+
+      - name: Setup Node
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: portfolio/package-lock.json
+
+      - name: Install
+        run: npm ci --prefix portfolio
+
+      - name: Content guard
+        run: node scripts/check-content.mjs
+
+      - name: Markdown
+        run: npm run lint:md --prefix portfolio
+
+      - name: Build portfolio
+        run: npm run build --prefix portfolio
+
+      - name: Dependency audit
+        run: npm audit --prefix portfolio --audit-level=high
+
+      - name: Accessibility
+        run: npm run a11y --prefix portfolio
+
+      - name: Links
+        uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8
+        with:
+          fail: true
+          args: >-
+            --verbose
+            --no-progress
+            --accept 200,206,429
+            --exclude linkedin\.com
+            --exclude github-readme-stats\.vercel\.app
+            --exclude mailto:
+            README.md
+            docs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}

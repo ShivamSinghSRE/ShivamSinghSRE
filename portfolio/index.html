@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Shivam Singh — Principal SRE, DevSecOps and Cloud Security</title>
+    <meta
+      name="description"
+      content="Shivam Singh is a senior SRE and DevSecOps engineer in San Francisco. Kubernetes, cloud security, and platform engineering across Azure, AWS, and GCP."
+    />
+    <link rel="canonical" href="https://github.com/ShivamSinghSRE" />
+    <meta name="theme-color" content="#f4f6f9" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0c1222" media="(prefers-color-scheme: dark)" />
+    <meta property="og:title" content="Shivam Singh — Principal SRE and DevSecOps" />
+    <meta
+      property="og:description"
+      content="Senior SRE and DevSecOps engineer in San Francisco. Kubernetes, cloud security, and platform engineering across Azure, AWS, and GCP."
+    />
+    <meta property="og:type" content="profile" />
+    <meta property="og:url" content="https://github.com/ShivamSinghSRE" />
+    <meta property="og:image" content="https://github.com/ShivamSinghSRE/ShivamSinghSRE/raw/main/assets/og.png" />
+    <meta
+      property="og:image:alt"
+      content="Shivam Singh. Principal SRE, DevSecOps, and Cloud Security. San Francisco, CA."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Shivam Singh — Principal SRE and DevSecOps" />
+    <meta
+      name="twitter:description"
+      content="Senior SRE and DevSecOps engineer in San Francisco. Kubernetes, cloud security, and platform engineering across Azure, AWS, and GCP."
+    />
+    <meta name="twitter:image" content="https://github.com/ShivamSinghSRE/ShivamSinghSRE/raw/main/assets/og.png" />
+    <link rel="icon" href="./icons/mark.svg" type="image/svg+xml" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Shivam Singh",
+        "jobTitle": "Head of DevSecOps",
+        "url": "https://github.com/ShivamSinghSRE",
+        "email": "mailto:shivam.singhdevops@gmail.com",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "San Francisco",
+          "addressRegion": "CA",
+          "addressCountry": "US"
+        },
+        "worksFor": { "@type": "Organization", "name": "Ezaix" },
+        "sameAs": ["https://linkedin.com/in/shivam", "https://github.com/ShivamSinghSRE"]
+      }
+    </script>
+    <script>
+      (function () {
+        var stored = null;
+        try {
+          stored = localStorage.getItem("theme");
+        } catch (e) {}
+        if (stored === "light" || stored === "dark") {
+          document.documentElement.setAttribute("data-theme", stored);
+        }
+        document.documentElement.classList.add("js");
+      })();
+    </script>
+  </head>
+  <body>
+    <a class="skip" href="#content">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap">
+        <a class="brand" href="#top">Shivam Singh</a>
+        <nav aria-label="Sections">
+          <ul class="nav">
+            <li><a href="#impact">Impact</a></li>
+            <li><a href="#architecture">Architecture</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#work">Work</a></li>
+            <li><a href="#repositories">Repositories</a></li>
+            <li><a href="#certifications">Certifications</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-pressed="false">Color theme</button>
+      </div>
+    </header>
+
+    <main id="content">
+      <div class="wrap" id="top">
+        <header class="hero">
+          <div>
+            <p class="kicker">San Francisco, CA</p>
+            <h1>Shivam Singh</h1>
+            <p class="role">Principal SRE · DevSecOps · Cloud Security · AI Infrastructure</p>
+            <p class="lede">
+              Senior SRE, DevSecOps and platform engineer with 8+ years securing and operating Azure, AWS and GCP.
+              I build Kubernetes platforms, put security gates on the path to production, and run services against SLOs.
+            </p>
+            <p class="lede">Open to international remote roles and to relocation, including the EU with visa sponsorship.</p>
+            <div class="hero-actions">
+              <a class="button primary" href="mailto:shivam.singhdevops@gmail.com">Email</a>
+              <a class="button" href="https://linkedin.com/in/shivam">LinkedIn</a>
+              <a class="button" href="https://github.com/ShivamSinghSRE">GitHub</a>
+            </div>
+          </div>
+          <svg class="motif" viewBox="0 0 280 220" aria-hidden="true">
+            <line x1="20" y1="150" x2="110" y2="40" />
+            <line x1="110" y1="40" x2="200" y2="90" />
+            <line x1="20" y1="150" x2="90" y2="180" />
+            <line x1="90" y1="180" x2="230" y2="160" />
+            <line x1="200" y1="90" x2="230" y2="160" />
+            <line x1="110" y1="40" x2="250" y2="30" />
+            <circle class="c" cx="20" cy="150" r="5" />
+            <circle class="a" cx="110" cy="40" r="7" />
+            <circle class="b" cx="200" cy="90" r="5" />
+            <circle class="c" cx="90" cy="180" r="4" />
+            <circle class="c" cx="230" cy="160" r="5" />
+            <circle class="b" cx="250" cy="30" r="4" />
+          </svg>
+        </header>
+
+        <section id="impact" aria-labelledby="impact-title">
+          <h2 id="impact-title">Engineering impact</h2>
+          <p class="section-intro">
+            Each figure is tied to the engagement that produced it. None of them is a standing promise about the next system.
+          </p>
+          <div class="metrics">
+            <article class="metric">
+              <p class="figure">99.99%</p>
+              <h3>Availability</h3>
+              <p>
+                Incident ownership for globally scaled systems at Google Operations Center, July 2020–October 2021. The CV
+                summary also connects this level with zero-downtime releases.
+              </p>
+            </article>
+            <article class="metric">
+              <p class="figure">~30%</p>
+              <h3>Lower MTTR</h3>
+              <p>SRE Manager at Snyk, within eight weeks, after SLO reporting, error budgets and incident management.</p>
+            </article>
+            <article class="metric">
+              <p class="figure">25%</p>
+              <h3>Less toil</h3>
+              <p>The same Snyk engagement, April–July 2024.</p>
+            </article>
+            <article class="metric">
+              <p class="figure">40%</p>
+              <h3>Faster deployments</h3>
+              <p>Nexus Ocean AI, July 2024–December 2025, by standardising Kubernetes and Terraform delivery.</p>
+            </article>
+            <article class="metric">
+              <p class="figure">40–50%</p>
+              <h3>Lower cloud spend</h3>
+              <p>
+                FinOps in the CV summary: rightsizing and open-source tooling. A separate Ezaix result was about USD 1,100 a
+                month from a VM-to-AKS migration.
+              </p>
+            </article>
+            <article class="metric">
+              <p class="figure">4</p>
+              <h3>Tenants at SOC 2 readiness</h3>
+              <p>
+                Ezaix, from January 2026. Four isolated production tenants, each on its own AKS cluster, including ISO 27001
+                in-scope environments.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section id="architecture" aria-labelledby="architecture-title">
+          <h2 id="architecture-title">Reference architecture</h2>
+          <p class="section-intro">
+            A generalised pattern from the platforms in the case studies. It is not a map of any client's network. No
+            endpoints, addresses, or account identifiers.
+          </p>
+          <div class="arch">
+            <ul class="arch-board">
+              <li>
+                <button type="button" class="node is-active" data-layer="edge" aria-expanded="true" aria-controls="layer-edge">
+                  Edge
+                  <small>WAF, TLS, rate limits</small>
+                </button>
+              </li>
+              <li>
+                <button type="button" class="node" data-layer="access" aria-expanded="false" aria-controls="layer-access">
+                  Access
+                  <small>Private network, least privilege</small>
+                </button>
+              </li>
+              <li>
+                <button type="button" class="node" data-layer="cluster" aria-expanded="false" aria-controls="layer-cluster">
+                  Cluster
+                  <small>Kubernetes policy</small>
+                </button>
+              </li>
+              <li>
+                <button type="button" class="node" data-layer="delivery" aria-expanded="false" aria-controls="layer-delivery">
+                  Delivery
+                  <small>GitOps and scan gates</small>
+                </button>
+              </li>
+              <li>
+                <button type="button" class="node" data-layer="data" aria-expanded="false" aria-controls="layer-data">
+                  Data
+                  <small>Managed, private</small>
+                </button>
+              </li>
+              <li>
+                <button type="button" class="node" data-layer="signals" aria-expanded="false" aria-controls="layer-signals">
+                  Signals
+                  <small>SLOs and traces</small>
+                </button>
+              </li>
+              <li>
+                <button type="button" class="node" data-layer="supply" aria-expanded="false" aria-controls="layer-supply">
+                  Supply chain
+                  <small>Scan, sign, SBOM</small>
+                </button>
+              </li>
+            </ul>
+            <div class="arch-panels">
+              <section class="panel is-active" id="layer-edge" aria-labelledby="layer-edge-title">
+                <h3 id="layer-edge-title">Edge</h3>
+                <p>
+                  Azure Front Door Premium with WAF, bot protection, rate limiting and HSTS on the private AKS platform.
+                  AWS WAF in front of the FIFA World Cup Qatar EKS platform. Cloudflare DNS, TLS, DDoS and WAF at Smart
+                  Energy Water. TLS is on the ingress for the Ezaix tenants.
+                </p>
+              </section>
+              <section class="panel" id="layer-access" aria-labelledby="layer-access-title">
+                <h3 id="layer-access-title">Access</h3>
+                <p>
+                  Deny-by-default Azure Firewall, VPN Gateway and private API access on the State of South Dakota platform.
+                  A network firewall on the Qatar EKS platform. Zero Trust access at Nexus Ocean AI. Least-privilege IAM
+                  and Kubernetes RBAC across the Ezaix tenants.
+                </p>
+              </section>
+              <section class="panel" id="layer-cluster" aria-labelledby="layer-cluster-title">
+                <h3 id="layer-cluster-title">Cluster</h3>
+                <p>
+                  AKS, EKS and GKE. CIS-aligned controls at Ezaix: non-root containers, requests and limits, HPA minimums.
+                  Istio on the Transport Ministry of Greece platform. Traefik in front of the Dhamecha findings register.
+                  Policy engines on the CV include OPA Gatekeeper, Kyverno and Falco.
+                </p>
+              </section>
+              <section class="panel" id="layer-delivery" aria-labelledby="layer-delivery-title">
+                <h3 id="layer-delivery-title">Delivery</h3>
+                <p>
+                  Staged GitOps promotion, signed commits, and Helm atomic deploys with a documented rollback. Canary and
+                  blue-green with automated rollback for FIFA Women's World Cup 2023. Argo CD on GAIA. GitHub Actions,
+                  GitLab CI, Azure DevOps and Jenkins, depending on the employer.
+                </p>
+              </section>
+              <section class="panel" id="layer-data" aria-labelledby="layer-data-title">
+                <h3 id="layer-data-title">Data</h3>
+                <p>
+                  Each Ezaix tenant has its own MongoDB Atlas project. The findings register uses PostgreSQL. The CV also
+                  lists Redis and Kafka in the data stack. Backup and an RTO under four hours are stated for Smart Energy
+                  Water. They are not stated for every platform.
+                </p>
+              </section>
+              <section class="panel" id="layer-signals" aria-labelledby="layer-signals-title">
+                <h3 id="layer-signals-title">Signals</h3>
+                <p>
+                  SLOs, SLIs and error budgets at Snyk, with Prometheus, Grafana and OpenTelemetry. Datadog on the Qatar
+                  platform. ELK, Prometheus, Grafana and Nagios at Turing. Azure Monitor and Application Insights at Smart
+                  Energy Water. CloudWatch is on the CV tool list.
+                </p>
+              </section>
+              <section class="panel" id="layer-supply" aria-labelledby="layer-supply-title">
+                <h3 id="layer-supply-title">Supply chain</h3>
+                <p>
+                  The Dhamecha gate blocks on Gitleaks, Semgrep, Trivy, Grype, Checkov, an SBOM and OWASP ZAP. The Ezaix
+                  tenant gates use Trivy for images and infrastructure, plus Gitleaks. Sigstore and Vault are on the CV
+                  tool list.
+                </p>
+              </section>
+            </div>
+          </div>
+        </section>
+
+        <section id="experience" aria-labelledby="experience-title">
+          <h2 id="experience-title">Experience</h2>
+          <p class="section-intro">Dates are the CV dates. Snyk overlaps Smart Energy Water by a few months. Both intervals are shown as recorded.</p>
+          <ol class="timeline">
+            <li class="job">
+              <p class="when">January 2026 – present</p>
+              <h3>Head of DevSecOps, Ezaix</h3>
+              <p>
+                Security, SRE and Azure compliance across four isolated enterprise and US government production tenants.
+                CIS-aligned AKS controls, five CI/CD gates, and a private AKS platform. Two high-severity incidents, an
+                authentication outage and a TLS handshake failure, closed with documented root cause.
+              </p>
+            </li>
+            <li class="job">
+              <p class="when">July 2024 – December 2025</p>
+              <h3>Head of Engineering, DevOps, Security and ML Infrastructure, Nexus Ocean AI</h3>
+              <p>
+                Kubernetes and Terraform standardised across AWS, Azure and GCP, cutting deployment time by 40%. Zero Trust,
+                with GDPR, SOC 2 and HIPAA controls mapped onto the platform. ML platform operations with Kubeflow, MLflow,
+                TensorFlow and PyTorch.
+              </p>
+            </li>
+            <li class="job">
+              <p class="when">April 2024 – July 2024</p>
+              <h3>SRE Manager, Snyk</h3>
+              <p>
+                SLO reporting, error budgets and incident management. About 30% lower MTTR within eight weeks, 25% less toil,
+                and 50% faster time-to-market on the delivery path. GitLab CI/CD, Kubernetes, Prometheus, Grafana,
+                OpenTelemetry.
+              </p>
+            </li>
+            <li class="job">
+              <p class="when">March 2023 – July 2024</p>
+              <h3>DevOps Tech Lead, Smart Energy Water</h3>
+              <p>
+                Azure DevOps and Terraform/ARM for AKS, databases and VMs. Disaster recovery with an RTO under four hours.
+                DNS, TLS, DDoS and WAF through Cloudflare. Azure Monitor, Application Insights, and cost governance.
+              </p>
+            </li>
+            <li class="job">
+              <p class="when">November 2022 – March 2023</p>
+              <h3>DevOps Tech Lead, Turing</h3>
+              <p>
+                Azure infrastructure and CI/CD with Terraform, Docker and Ansible. Monitoring for four environments with ELK,
+                Prometheus, Grafana and Nagios.
+              </p>
+            </li>
+            <li class="job">
+              <p class="when">October 2021 – October 2022</p>
+              <h3>Head of Infrastructure, Neoma AI</h3>
+              <p>
+                FIFA World Cup Qatar 2022, FIFA Women's World Cup 2023, the GAIA Kubernetes platform, and the Transport
+                Ministry of Greece. AWS and Azure operations, and a monolith moved to Docker microservices.
+              </p>
+            </li>
+            <li class="job">
+              <p class="when">July 2020 – October 2021</p>
+              <h3>Site Reliability Engineer, Google Operations Center</h3>
+              <p>
+                Incident response for globally scaled systems at 99.99% uptime. Recurring failures turned into fixes through
+                RCA and blameless postmortems. Capacity planning, logging and monitoring at peak.
+              </p>
+            </li>
+            <li class="job">
+              <p class="when">October 2018 – July 2020</p>
+              <h3>DevOps Engineer, BCS Technology International</h3>
+              <p>
+                AWS and Jenkins with Terraform and Docker. Support for security audits. Kubernetes tuning that improved
+                application performance by 20%.
+              </p>
+            </li>
+            <li class="job">
+              <p class="when">July 2017 – October 2018</p>
+              <h3>Cloud Engineer, IBM</h3>
+              <p>
+                Jenkins, IBM One Pipeline, Docker, Kubernetes and Ansible, cutting provisioning and deployment time by 30%.
+                Db2 Warehouse latency reduced by 15%.
+              </p>
+            </li>
+          </ol>
+        </section>
+
+        <section id="skills" aria-labelledby="skills-title">
+          <h2 id="skills-title">Expertise</h2>
+          <p class="section-intro">
+            Grouped from the CV. Tools that show up only in a public repository, and not on the CV, are left out of this list.
+          </p>
+          <ul class="filters">
+            <li><button type="button" class="filter" data-filter="all" aria-pressed="true">All</button></li>
+            <li><button type="button" class="filter" data-filter="cloud" aria-pressed="false">Cloud</button></li>
+            <li><button type="button" class="filter" data-filter="native" aria-pressed="false">Cloud-native</button></li>
+            <li><button type="button" class="filter" data-filter="security" aria-pressed="false">DevSecOps</button></li>
+            <li><button type="button" class="filter" data-filter="compliance" aria-pressed="false">Compliance</button></li>
+            <li><button type="button" class="filter" data-filter="sre" aria-pressed="false">SRE</button></li>
+            <li><button type="button" class="filter" data-filter="observability" aria-pressed="false">Observability</button></li>
+            <li><button type="button" class="filter" data-filter="iac" aria-pressed="false">IaC</button></li>
+            <li><button type="button" class="filter" data-filter="cicd" aria-pressed="false">CI/CD</button></li>
+            <li><button type="button" class="filter" data-filter="aiml" aria-pressed="false">AI infrastructure</button></li>
+            <li><button type="button" class="filter" data-filter="finops" aria-pressed="false">FinOps</button></li>
+          </ul>
+          <div class="skills">
+            <article class="card" data-domain="cloud">
+              <h3>Cloud infrastructure</h3>
+              <p>
+                Azure: AKS, Front Door Premium WAF, Azure Firewall, Key Vault, VPN Gateway, Private Link. AWS: EKS, EC2, S3,
+                RDS, Lambda, Security Hub. GCP: GKE, IAM, VPC. Cloudflare, DNS, TLS and mTLS, private networking.
+              </p>
+            </article>
+            <article class="card" data-domain="native">
+              <h3>Cloud-native</h3>
+              <p>Kubernetes on AKS, EKS and GKE. Docker, Helm, Istio, Traefik. MongoDB Atlas, PostgreSQL, Redis, Kafka.</p>
+            </article>
+            <article class="card" data-domain="security">
+              <h3>Cybersecurity and DevSecOps</h3>
+              <p>
+                Trivy, Gitleaks, Semgrep, Grype, Checkov, OWASP ZAP, Snyk. Falco, OPA Gatekeeper, Kyverno, Sigstore. Vault,
+                Azure Key Vault, SBOM. Vulnerability management and incident response. Zero Trust, least-privilege IAM,
+                Kubernetes RBAC.
+              </p>
+            </article>
+            <article class="card" data-domain="compliance">
+              <h3>Security and compliance</h3>
+              <p>SOC 2 readiness, ISO 27001, HIPAA, GDPR, CIS Benchmarks. Audit-ready evidence and change records.</p>
+            </article>
+            <article class="card" data-domain="sre">
+              <h3>Site reliability</h3>
+              <p>
+                SLOs, SLIs, error budgets. Incident response, RCA and blameless postmortems. Disaster recovery with an RTO
+                and RPO. Capacity planning, toil reduction, zero-downtime releases.
+              </p>
+            </article>
+            <article class="card" data-domain="observability">
+              <h3>Observability</h3>
+              <p>Prometheus, Grafana, OpenTelemetry, Datadog, ELK and OpenSearch, Azure Monitor, Application Insights, CloudWatch, Nagios.</p>
+            </article>
+            <article class="card" data-domain="iac">
+              <h3>Infrastructure as code</h3>
+              <p>Terraform, Bicep, ARM, Ansible. Python, Bash, PowerShell.</p>
+            </article>
+            <article class="card" data-domain="cicd">
+              <h3>CI/CD and GitOps</h3>
+              <p>
+                GitHub Actions, GitLab CI/CD, Azure DevOps, Jenkins, IBM One Pipeline. Argo CD. Signed commits, staged
+                promotion, Helm atomic deploys, canary and blue-green.
+              </p>
+            </article>
+            <article class="card" data-domain="aiml">
+              <h3>AI and ML infrastructure</h3>
+              <p>
+                Platform operations for Kubeflow, MLflow, TensorFlow and PyTorch at Nexus Ocean AI. This is the running of
+                the platform, not model research.
+              </p>
+            </article>
+            <article class="card" data-domain="finops">
+              <h3>FinOps</h3>
+              <p>Rightsizing, open-source tooling in place of overlapping managed services, and cost governance on Azure.</p>
+            </article>
+          </div>
+        </section>
+
+        <section id="work" aria-labelledby="work-title">
+          <h2 id="work-title">Selected work</h2>
+          <p class="section-intro">
+            Eight engagements from the CV. Open a study for the architecture, the controls, and what was deliberately left
+            unstated. Diagrams name products only.
+          </p>
+          <div class="work">
+            <details class="study">
+              <summary>FIFA World Cup Qatar 2022 — private EKS, zero-downtime releases</summary>
+              <div class="study-body">
+                <img src="./architecture/fifa-eks.svg" alt="Diagram: WAF, network firewall, private EKS, Datadog, and Security Hub. No endpoints shown." />
+                <h3>Challenge</h3>
+                <p>A private EKS platform for the tournament, with edge protection, visible security checks, and releases that did not take the service down.</p>
+                <h3>Architecture and stack</h3>
+                <p>Private Amazon EKS, AWS WAF, a network firewall, AWS Security Hub, Datadog.</p>
+                <h3>Security and reliability</h3>
+                <p>Controls stated: WAF, network firewall, Security Hub. Reliability: zero-downtime progressive delivery.</p>
+                <h3>Contribution and outcome</h3>
+                <p>Built at Neoma AI, Head of Infrastructure. Outcome stated: zero-downtime releases. No traffic figure, and the 99.99% availability number is not this event's.</p>
+              </div>
+            </details>
+            <details class="study">
+              <summary>FIFA Women's World Cup 2023 — canary and blue-green</summary>
+              <div class="study-body">
+                <img src="./architecture/gitops-delivery.svg" alt="Diagram: CI, canary, blue-green, automated rollback." />
+                <h3>Challenge</h3>
+                <p>Ship a Kubernetes workload with a gradual release and an automated way back.</p>
+                <h3>Architecture and stack</h3>
+                <p>CI/CD onto Kubernetes. Canary and blue-green. The CI product is not named for this project.</p>
+                <h3>Security and reliability</h3>
+                <p>Security tooling is not itemised on the CV for this project. Reliability: canary, blue-green, automated rollback, zero-downtime releases.</p>
+                <h3>Contribution and outcome</h3>
+                <p>Built the CI/CD platform at Neoma AI. No error-rate figure is stated.</p>
+              </div>
+            </details>
+            <details class="study">
+              <summary>GAIA — Terraform, Argo CD, multi-region ECR</summary>
+              <div class="study-body">
+                <img src="./architecture/gaia-gitops.svg" alt="Diagram: Terraform, Amazon EKS, Argo CD, multi-region ECR." />
+                <h3>Challenge</h3>
+                <p>A repeatable EKS footprint and a GitOps path, with images in more than one region.</p>
+                <h3>Architecture and stack</h3>
+                <p>Terraform templates for EKS, automated Argo CD, multi-region Amazon ECR.</p>
+                <h3>Security and reliability</h3>
+                <p>Security controls are not itemised for GAIA. Reliability: GitOps via Argo CD. RTO is not stated.</p>
+                <h3>Contribution and outcome</h3>
+                <p>Created the templates and the Argo CD automation at Neoma AI. The 40% deployment-time result belongs to a later role, not to GAIA.</p>
+              </div>
+            </details>
+            <details class="study">
+              <summary>Transport Ministry of Greece — GitOps, Istio, chaos experiments</summary>
+              <div class="study-body">
+                <img src="./architecture/istio-resilience.svg" alt="Diagram: GitOps, Helm, Istio, chaos experiments." />
+                <h3>Challenge</h3>
+                <p>See failure modes before they reached production.</p>
+                <h3>Architecture and stack</h3>
+                <p>GitOps, Helm, Istio, chaos engineering. The cloud provider for this project is not named.</p>
+                <h3>Security and reliability</h3>
+                <p>Istio is stated. Mutual TLS is not, so it is not claimed. Chaos experiments ran before production.</p>
+                <h3>Contribution and outcome</h3>
+                <p>Delivered the workflows and charts, operated the mesh, and ran the experiments at Neoma AI. No downtime figure is stated for this system.</p>
+              </div>
+            </details>
+            <details class="study">
+              <summary>Dhamecha Group — Security Intelligence Platform</summary>
+              <div class="study-body">
+                <img src="./architecture/findings-register.svg" alt="Diagram: fifty pipelines, a five-minute sync, Fastify, PostgreSQL, Traefik on AKS." />
+                <h3>Challenge</h3>
+                <p>Pipeline findings were spread too widely to review as one estate.</p>
+                <h3>Architecture and stack</h3>
+                <p>React and TypeScript, Fastify, PostgreSQL, on AKS behind Traefik. Fifty Azure DevOps pipelines synced every five minutes.</p>
+                <h3>Security and reliability</h3>
+                <p>RBAC, secret redaction, and an audit log. The sync cadence is stated. Replica count and RPO are not.</p>
+                <h3>Contribution and outcome</h3>
+                <p>Built at Ezaix. One findings register for those 50 pipelines.</p>
+              </div>
+            </details>
+            <details class="study">
+              <summary>Dhamecha Group — DevSecOps pipeline gates</summary>
+              <div class="study-body">
+                <img src="./architecture/pipeline-gates.svg" alt="Diagram: Gitleaks, Semgrep, Trivy and Grype, Checkov, OWASP ZAP." />
+                <h3>Challenge</h3>
+                <p>HRMS pipelines could merge vulnerable images, leaked secrets, and unreviewed infrastructure changes.</p>
+                <h3>Architecture and stack</h3>
+                <p>A blocking gate as reusable Azure DevOps templates, wired into four HRMS pipelines. Gitleaks, Semgrep, Trivy, Grype, Checkov, SBOM, OWASP ZAP.</p>
+                <h3>Security and reliability</h3>
+                <p>
+                  Related work on the same client: containers hardened with a non-root user, a read-only root filesystem,
+                  dropped capabilities, health probes, and Helm atomic rollback. A base image with 23 critical and 264 high
+                  CVEs was replaced by one with zero blocking Trivy and Grype findings.
+                </p>
+                <h3>Contribution and outcome</h3>
+                <p>Wrote the gate and the hardening at Ezaix. Audited 8 of 49 pipelines and logged 27 findings, including 2 critical and 10 high. The other 41 pipelines were not in that audit.</p>
+              </div>
+            </details>
+            <details class="study">
+              <summary>Keurig Dr Pepper and three tenants — Azure compliance</summary>
+              <div class="study-body">
+                <img src="./architecture/four-tenants.svg" alt="Diagram: four isolated tenants, each with its own AKS cluster, CIS-aligned controls, and SOC 2 evidence." />
+                <h3>Challenge</h3>
+                <p>Four production tenants, including enterprise and US government estates, needed isolation and SOC 2 evidence. ISO 27001 was in scope for the environments the role describes. The other three tenant names are not on the CV.</p>
+                <h3>Architecture and stack</h3>
+                <p>Each tenant on its own AKS cluster and its own MongoDB Atlas project. Legacy VMs moved to AKS and managed data services.</p>
+                <h3>Security and reliability</h3>
+                <p>
+                  Operating model stated for these tenants: least-privilege RBAC, Key Vault, non-root containers, requests and
+                  limits, HPA minimums, TLS ingress, and five gates (Trivy image and IaC, Gitleaks, signed commits, staged
+                  GitOps, Helm atomic deploys). Change records in Jira and Azure Repos.
+                </p>
+                <h3>Contribution and outcome</h3>
+                <p>Led the work at Ezaix. SOC 2 evidence across the four tenants. The migration saved about USD 1,100 a month. That saving is not restated as the broader 40–50% FinOps range.</p>
+              </div>
+            </details>
+            <details class="study">
+              <summary>State of South Dakota — private SOC 2 AKS</summary>
+              <div class="study-body">
+                <img src="./architecture/private-edge.svg" alt="Diagram: Front Door WAF, VPN Gateway, deny-by-default firewall, private AKS." />
+                <h3>Challenge</h3>
+                <p>A SOC 2 production platform that is private by default, on dedicated subscriptions.</p>
+                <h3>Architecture and stack</h3>
+                <p>Bicep. Deny-by-default Azure Firewall, VPN Gateway, private API access, Azure Front Door Premium with WAF, bot protection, rate limiting and HSTS.</p>
+                <h3>Security and reliability</h3>
+                <p>The controls named above. RTO, backup, and multi-region behaviour are not stated for this platform.</p>
+                <h3>Contribution and outcome</h3>
+                <p>Delivered at Ezaix. The CV does not say whether this platform is one of the four tenants, and this page does not decide that.</p>
+              </div>
+            </details>
+          </div>
+        </section>
+
+        <section id="repositories" aria-labelledby="repositories-title">
+          <h2 id="repositories-title">Repositories</h2>
+          <p class="section-intro">
+            The six strongest non-fork repositories on the account. Descriptions are proposed and are not applied yet. Empty
+            stubs and a Terragrunt study copy that still carries upstream code owners are left off the list on purpose.
+            Live GitHub activity stays on the profile. This page does not redraw those counts.
+          </p>
+          <div class="repos">
+            <article class="repo">
+              <h3><a href="https://github.com/ShivamSinghSRE/Terragrunt-Aws-Private-Eks">Terragrunt-Aws-Private-Eks</a></h3>
+              <p>Terragrunt and Terraform for a private Amazon EKS cluster. The clearest infrastructure sample.</p>
+            </article>
+            <article class="repo">
+              <h3><a href="https://github.com/ShivamSinghSRE/Envoy-Proxy-Go">Envoy-Proxy-Go</a></h3>
+              <p>A small Envoy xDS control plane in Go. A study repo. One unrelated script should come out before it is featured.</p>
+            </article>
+            <article class="repo">
+              <h3><a href="https://github.com/ShivamSinghSRE/prometheus-grafana-kubernetes">prometheus-grafana-kubernetes</a></h3>
+              <p>Prometheus and Grafana Helm values for Kubernetes. Screenshots in the repo still need a human review.</p>
+            </article>
+            <article class="repo">
+              <h3><a href="https://github.com/ShivamSinghSRE/LogCleanUp-Linux">LogCleanUp-Linux</a></h3>
+              <p>Bash maintenance for log retention, index cleanup, and host snapshots.</p>
+            </article>
+            <article class="repo">
+              <h3><a href="https://github.com/ShivamSinghSRE/Azure_DevOps_React_IOS_CI_CD">Azure_DevOps_React_IOS_CI_CD</a></h3>
+              <p>Azure DevOps pipeline for an iOS build and App Center distribution. The certificate password stays in a variable group.</p>
+            </article>
+            <article class="repo">
+              <h3><a href="https://github.com/ShivamSinghSRE/AWS_AMI_Creation">AWS_AMI_Creation</a></h3>
+              <p>Scheduled Lambda jobs that create and delete EC2 AMIs, with an IAM role and setup notes.</p>
+            </article>
+          </div>
+        </section>
+
+        <section id="certifications" aria-labelledby="certifications-title">
+          <h2 id="certifications-title">Certifications</h2>
+          <p class="section-intro">Three certifications. Verification links are not published yet. Vendor badge artwork is not used.</p>
+          <div class="certs">
+            <article class="cert">
+              <img src="./certifications/aws-devops-engineer-professional.svg" alt="" />
+              <h3>AWS Certified DevOps Engineer – Professional</h3>
+              <p>Credential link not published.</p>
+            </article>
+            <article class="cert">
+              <img src="./certifications/gcp-professional-cloud-architect.svg" alt="" />
+              <h3>Google Cloud Professional Cloud Architect</h3>
+              <p>Credential link not published.</p>
+            </article>
+            <article class="cert">
+              <img src="./certifications/gcp-professional-cloud-security-engineer.svg" alt="" />
+              <h3>Google Cloud Professional Cloud Security Engineer</h3>
+              <p>Credential link not published.</p>
+            </article>
+          </div>
+        </section>
+
+        <section id="opportunities" aria-labelledby="opportunities-title">
+          <h2 id="opportunities-title">Opportunities</h2>
+          <p class="section-intro">
+            San Francisco, CA. International remote, and relocation, including the EU with visa sponsorship.
+          </p>
+          <ul class="roles">
+            <li>Principal SRE</li>
+            <li>Staff Platform Engineer</li>
+            <li>Head of DevSecOps</li>
+            <li>Cloud Security Architect</li>
+            <li>Principal Infrastructure Engineer</li>
+            <li>Engineering Manager</li>
+            <li>AI Infrastructure Architect</li>
+            <li>Consulting</li>
+            <li>Partnerships</li>
+          </ul>
+        </section>
+
+        <section id="contact" aria-labelledby="contact-title">
+          <h2 id="contact-title">Contact</h2>
+          <p class="section-intro">Email and LinkedIn. No other channel is listed.</p>
+          <div class="contact-row">
+            <a class="button primary" href="mailto:shivam.singhdevops@gmail.com">shivam.singhdevops@gmail.com</a>
+            <a class="button" href="https://linkedin.com/in/shivam">linkedin.com/in/shivam</a>
+            <a class="button" href="https://github.com/ShivamSinghSRE">github.com/ShivamSinghSRE</a>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <p>English C1. Hindi, native. Punjabi, fluent.</p>
+        <p>B.Tech, Computer Science, National Institute of Technology Delhi, 2018.</p>
+        <p>San Francisco, CA. Updated December 2026. This site is not published to GitHub Pages.</p>
+      </div>
+    </footer>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>

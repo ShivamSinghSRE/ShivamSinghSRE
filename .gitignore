@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.cache/
+lychee/
+*.log
+.DS_Store
+portfolio/dist/
