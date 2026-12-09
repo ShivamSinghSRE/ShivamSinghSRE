@@ -22,7 +22,11 @@ const themeButton = document.querySelector("#theme-toggle");
 
 function paintThemeButton(theme) {
   const next = theme === "dark" ? "light" : "dark";
-  themeButton.textContent = next === "dark" ? "Dark theme" : "Light theme";
+  themeButton.textContent = next === "dark" ? "Dark" : "Light";
+  themeButton.setAttribute(
+    "aria-label",
+    next === "dark" ? "Switch to dark theme" : "Switch to light theme",
+  );
   themeButton.setAttribute("aria-pressed", theme === "dark" ? "true" : "false");
 }
 
