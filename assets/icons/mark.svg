@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img">
+  <title>Shivam Singh</title>
+  <rect width="64" height="64" rx="12" fill="#0c1222"/>
+  <circle cx="18" cy="40" r="4" fill="#3b82f6"/>
+  <circle cx="34" cy="22" r="4" fill="#3aa7b8"/>
+  <circle cx="48" cy="40" r="4" fill="#8ea0bd"/>
+  <path d="M18 40 L34 22 L48 40" fill="none" stroke="#2a3a56" stroke-width="1.5"/>
+</svg>

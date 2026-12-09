@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img">
+  <title>Shivam Singh</title>
+  <rect width="1200" height="630" fill="#0c1222"/>
+  <rect width="1200" height="4" fill="#3b82f6"/>
+  <g fill="none" stroke="none"><line x1="820" y1="216" x2="970" y2="188" stroke="#2a3a56" stroke-width="1.25"/><line x1="820" y1="216" x2="916" y2="288" stroke="#2a3a56" stroke-width="1.25"/><line x1="970" y1="188" x2="1030" y2="258" stroke="#2a3a56" stroke-width="1.25"/><line x1="916" y1="288" x2="1030" y2="258" stroke="#2a3a56" stroke-width="1.25"/><line x1="916" y1="288" x2="856" y2="356" stroke="#2a3a56" stroke-width="1.25"/><line x1="856" y1="356" x2="988" y2="368" stroke="#2a3a56" stroke-width="1.25"/><line x1="1030" y1="258" x2="1070" y2="330" stroke="#2a3a56" stroke-width="1.25"/><line x1="988" y1="368" x2="1070" y2="330" stroke="#2a3a56" stroke-width="1.25"/><circle cx="820" cy="216" r="4" fill="#8ea0bd"/><circle cx="970" cy="188" r="4" fill="#8ea0bd"/><circle cx="916" cy="288" r="4" fill="#8ea0bd"/><circle cx="1030" cy="258" r="6" fill="#3b82f6"/><circle cx="856" cy="356" r="4" fill="#8ea0bd"/><circle cx="988" cy="368" r="4" fill="#8ea0bd"/><circle cx="1070" cy="330" r="4" fill="#3aa7b8"/></g>
+  <text x="72" y="230" fill="#d6e4ff" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" letter-spacing="2.6">SAN FRANCISCO, CA</text>
+  <text x="72" y="320" fill="#e7edf6" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="72" font-weight="650">Shivam Singh</text>
+  <text x="72" y="390" fill="#e7edf6" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="28">Principal SRE · DevSecOps · Cloud Security</text>
+  <text x="72" y="450" fill="#b7c3d6" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="22">Reliable, secure infrastructure on Azure, AWS, and GCP.</text>
+</svg>

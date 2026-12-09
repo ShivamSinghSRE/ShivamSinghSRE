@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 200" width="720" height="200" role="img">
+  <title>Four-tenant compliance</title>
+  <rect width="720" height="200" rx="12" fill="#0c1222"/>
+  <rect x="0" y="0" width="4" height="200" fill="#3b82f6"/>
+  <text x="36" y="52" fill="#3aa7b8" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="1.4">EZAIX</text>
+  <text x="36" y="102" fill="#e7edf6" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="28" font-weight="620">Four-tenant compliance</text>
+  <text x="36" y="146" fill="#b7c3d6" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="16">Isolated AKS estates, SOC 2 evidence</text>
+</svg>
