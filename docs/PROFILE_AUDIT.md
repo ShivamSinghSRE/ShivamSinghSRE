@@ -170,7 +170,7 @@ Each of those would do more for the profile than another fork.
 1. Replace the README with the verified narrative, theme-aware SVG, scoped metrics, and no vanity widgets.
 2. Add the case studies, the design system, this audit, the verification file, and the maintenance guide.
 3. Add the static portfolio under `portfolio/` and leave Pages off.
-4. Add CI: content guard, Markdown lint, link check, pa11y, npm audit, Gitleaks, Trivy, dependency review. Actions pinned to commit SHAs. `contents: read` except dependency review, which also has `pull-requests: read`.
+4. Add CI: content guard, Markdown lint, link check, pa11y, npm audit, Gitleaks, and Trivy. Actions pinned to commit SHAs. Every job is `contents: read`. GitHub dependency review is omitted: the API returned 403 on this account.
 5. Leave every other repository untouched.
 
 ## Plan that still needs him

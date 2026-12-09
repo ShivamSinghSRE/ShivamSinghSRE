@@ -47,9 +47,11 @@ Link checking in CI uses lychee. LinkedIn and the stats-image host are excluded 
 
 `.github/workflows/ci.yml` builds the site, lints Markdown, runs the content guard, audits npm dependencies, checks links, and runs pa11y.
 
-`.github/workflows/security.yml` runs Gitleaks and Trivy (`vuln` scanner, HIGH and CRITICAL, exit code 1). On pull requests it also runs the dependency-review action.
+`.github/workflows/security.yml` runs Gitleaks and Trivy (`vuln` scanner, HIGH and CRITICAL, exit code 1). `npm audit --audit-level=high` runs in the CI workflow. Together those are the dependency scan.
 
-Every third-party action is pinned to a full commit SHA. Permissions on each job are `contents: read`, plus `pull-requests: read` only for dependency review. Gitleaks is configured not to comment on the pull request and not to upload a SARIF artifact, so the job does not need write scope. The repository is a personal account, which is the case that does not need a Gitleaks organisation license. If the repository moves under an organisation, the workflow will need `GITLEAKS_LICENSE` as a secret before it will pass. Do not commit that license.
+GitHub's dependency-review action is not in the workflow. On the first pull request it returned HTTP 403 from the dependency review API (`Forbidden` on the compare endpoint). That API is unavailable unless the account has the dependency graph enabled for this repository, which this change cannot turn on. Trivy and npm audit do not need it.
+
+Every third-party action is pinned to a full commit SHA. Permissions on each job are `contents: read`. Gitleaks is configured not to comment on the pull request and not to upload a SARIF artifact, so the job does not need write scope. The repository is a personal account, which is the case that does not need a Gitleaks organisation license. If the repository moves under an organisation, the workflow will need `GITLEAKS_LICENSE` as a secret before it will pass. Do not commit that license.
 
 Nothing in the workflows downloads a script and executes it. Tooling comes from pinned actions or from `npm ci` against `portfolio/package-lock.json`.
 
