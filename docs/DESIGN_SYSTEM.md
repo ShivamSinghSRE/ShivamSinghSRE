@@ -16,18 +16,18 @@ References for tone, not for copying pixels: Linear, Vercel, Stripe. Restrained 
 
 Tokens are the same names in SVG and in CSS.
 
+The portfolio uses a paper and graphite palette. Sections are separated by hairlines, not by cards. Numbers are set in IBM Plex Mono. The accent is reserved for focus and for the active state, not for filling every control.
+
 | Token | Dark | Light | Use |
 | --- | --- | --- | --- |
-| Background | `#0c1222` | `#f4f6f9` | Page |
-| Surface | `#141c2f` | `#ffffff` | Cards, diagram nodes |
-| Line | `#2a3a56` | `#d5dce8` | Hairlines, diagram edges |
-| Text | `#e7edf6` | `#121826` | Body and titles |
-| Muted | `#b7c3d6` | `#3d4c63` | Secondary copy. Both pairs were chosen to clear WCAG AA for normal text on the page background. |
-| Faint | `#8ea0bd` | `#5c6d88` | Diagram captions and tertiary labels on a surface, not for long paragraphs |
-| Accent | `#3b82f6` | `#1d4ed8` | Rules, links, the active diagram node |
-| Cyan | `#3aa7b8` | `#0f766e` | A single secondary mark. Never a glow. |
+| Background | `#090b10` | `#f6f5f3` | Page |
+| Text | `#f3f4f6` | `#141414` | Body and titles |
+| Muted | `#c5ceda` | `#3e4654` | Secondary copy. Both pairs clear WCAG AA on the page background. |
+| Line | `#2a303b` | `#ddd9d2` | Hairlines |
+| Accent | `#9db7ff` | `#1d4ed8` | Focus ring. Links are the text colour, underlined. |
+| Fill | `#f3f4f6` | `#141414` | The one solid button, with the opposite ink as its label. |
 
-Accent blue is not used as a fill behind white text. Filled buttons and the active skill filter use `#1d4ed8`, which clears WCAG AA with white at 6.7:1. `#3b82f6` stays the link and rule colour. On the dark page it clears 4.5:1 against the background. Eyebrows in the SVG use `#d6e4ff`.
+The solid button uses the page ink as its fill and the page background as its label, so contrast stays high in both themes. Skill filters and architecture nodes show the active state with an underline in the text colour, not a filled pill. SVG eyebrows still use `#d6e4ff` on the dark banner.
 
 `color-scheme` is set so scrollbars and native controls follow the theme.
 
@@ -37,7 +37,7 @@ The portfolio loads IBM Plex Sans and IBM Plex Mono through `@fontsource`, so th
 
 README and SVG artwork cannot rely on a webfont GitHub will not load. SVG text uses a system stack: `ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial, sans-serif`. The wording is in the file, so a missing face does not remove the content.
 
-Scale, portfolio: 13px labels, 15–16px body, 20px card titles, 40–56px hero. Line height 1.5 for body, 1.15 for display. Tracking of 0.08em on eyebrows only.
+Scale, portfolio: 12px indexes, 15px supporting copy, 17px body, display from 56px to 96px. Line height 1.6 for body and 0.92 for the name. Section numbers sit above the heading in mono.
 
 ## Theme behaviour
 
